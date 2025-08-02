@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grand Scale Construction</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary-bg: #0f172a;
+      --secondary-bg: #1e293b;
+      --accent-color: #38bdf8;
+      --text-color: #f1f5f9;
+      --card-bg: #334155;
+    }
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background-color: var(--primary-bg);
+      color: var(--text-color);
+      line-height: 1.6;
+    }
+    header {
+      background-color: var(--secondary-bg);
+      color: white;
+      padding: 1.5rem;
+      text-align: center;
+    }
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: var(--secondary-bg);
+      padding: 1rem 2rem;
+      flex-wrap: wrap;
+    }
+    .logo {
+      font-weight: bold;
+      font-size: 1.2rem;
+    }
+    .menu {
+      display: flex;
+      gap: 1.5rem;
+    }
+    nav a {
+      color: var(--text-color);
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .hero {
+      background: url('https://source.unsplash.com/1600x600/?roofing,construction') no-repeat center center/cover;
+      height: 400px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 2rem;
+      font-weight: bold;
+      text-shadow: 2px 2px 6px black;
+      text-align: center;
+    }
+    .section {
+      padding: 3rem 2rem;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .section h2 {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+      color: var(--accent-color);
+    }
+    .services, .testimonials {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+    }
+    .card {
+      background-color: var(--card-bg);
+      padding: 1.5rem;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    }
+    .quote-form {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+    .quote-form input, .quote-form textarea {
+      padding: 0.75rem;
+      border: none;
+      border-radius: 6px;
+      font-size: 1rem;
+    }
+    .quote-form button {
+      padding: 0.75rem;
+      background-color: var(--accent-color);
+      color: white;
+      border: none;
+      border-radius: 6px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    footer {
+      background-color: var(--secondary-bg);
+      color: white;
+      text-align: center;
+      padding: 2rem;
+    }
+    @media (max-width: 768px) {
+      .menu {
+        flex-direction: column;
+        gap: 1rem;
+        width: 100%;
+        margin-top: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Grand Scale Construction Ltd</h1>
+    <p>Your Trusted Auckland Roofing & Painting Professionals</p>
+  </header>
+  <nav>
+    <div class="logo">GRAND SCALE</div>
+    <div class="menu">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#testimonials">Testimonials</a>
+      <a href="#contact">Contact</a>
+      <a href="#quote">Get a Quote</a>
+    </div>
+  </nav>
+  <div class="hero">
+    Serving Greater Auckland with Roofing, Painting & More
+  </div>
+
+  <section class="section" id="about">
+    <h2>About Us</h2>
+    <p>Grand Scale Construction Ltd is a trusted local company based in Auckland, offering a full range of interior/exterior services including roofing, painting, GIB fixing, flooring, and property maintenance. We serve all of Auckland—Central, West, East, South, and the North Shore. We pride ourselves on 5-star service, quality materials, and full customer satisfaction. Free consultations available.</p>
+  </section>
+
+  <section class="section" id="services">
+    <h2>Our Services</h2>
+    <div class="services">
+      <div class="card">
+        <h3>Roofing</h3>
+        <p>Residential and commercial roof installation and repair. High-quality finishes, metal roofing, and long-term durability.</p>
+      </div>
+      <div class="card">
+        <h3>Interior & Exterior Painting</h3>
+        <p>Professional painting services for homes and businesses. From walls to cladding, we deliver smooth and lasting results.</p>
+      </div>
+      <div class="card">
+        <h3>GIB Fixing & Stopping</h3>
+        <p>Expert GIB installation and finishing for flat and smooth surfaces—ready for painting or decorating.</p>
+      </div>
+      <div class="card">
+        <h3>Flooring</h3>
+        <p>Vinyl, timber, and laminate flooring solutions to suit your space, style, and budget.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="testimonials">
+    <h2>What Our Customers Say</h2>
+    <div class="testimonials">
+      <div class="card">
+        <p>“Grand Scale delivered amazing results on time and under budget. Highly recommended!” – Amanda L.</p>
+      </div>
+      <div class="card">
+        <p>“I’m thrilled with the roof work. They even cleaned up everything after!” – Jason W.</p>
+      </div>
+      <div class="card">
+        <p>“Great team, friendly communication, and professional finish on our paint job.” – Sarah K.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="quote">
+    <h2>Request a Free Quote</h2>
+    <form class="quote-form">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <input type="text" name="service" placeholder="Service Needed (e.g. Roofing, Painting)" required>
+      <textarea name="details" rows="5" placeholder="Brief description of your project" required></textarea>
+      <button type="submit">Submit Request</button>
+    </form>
+  </section>
+
+  <section class="section" id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: info@grandscale.co.nz<br>
+    Phone: 021 000 0000<br>
+    Location: Auckland, New Zealand<br>
+    Get in touch for a free consultation.</p>
+  </section>
+
+  <footer>
+    &copy; 2025 Grand Scale Construction Ltd. All rights reserved. | Powered by HTML & CSS
+  </footer>
+</body>
+</html>
